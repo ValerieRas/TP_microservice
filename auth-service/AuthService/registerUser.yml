@@ -1,0 +1,22 @@
+info:
+  name: registerUser
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3002/auth/local/register
+  body:
+    type: json
+    data: |-
+      {
+        "user_name":"SabSab",
+        "mdp":"SabSab"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
